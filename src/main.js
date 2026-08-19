@@ -1,4 +1,3 @@
-//TODO: animate the group of meshes
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { distance, radians } from 'three/src/nodes/math/MathNode.js';
