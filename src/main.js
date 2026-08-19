@@ -12,25 +12,25 @@ const sphereGeometry = new THREE.SphereGeometry(1, 32, 32);
 
 const textureLoader = new THREE.TextureLoader();
 const sunTexture = textureLoader.load(
-  '/static/textures/2k_sun.jpg'
+  '/textures/2k_sun.jpg'
 )
 const venusTexture = textureLoader.load(
-  '/static/textures/2k_venus_surface.jpg'
+  '/textures/2k_venus_surface.jpg'
 )
 const mercuryTexture = textureLoader.load(
-  '/static/textures/2k_mercury.jpg'
+  '/textures/2k_mercury.jpg'
 )
 const earthTexture = textureLoader.load(
-  '/static/textures/2k_earth_daymap.jpg'
+  '/textures/2k_earth_daymap.jpg'
 )
 const marsTexture = textureLoader.load(
-  '/static/textures/2k_mars.jpg'
+  '/textures/2k_mars.jpg'
 )
 const moonTexture = textureLoader.load(
-  '/static/textures/2k_moon.jpg'
+  '/textures/2k_moon.jpg'
 )
 const backgroundTexture = textureLoader.load(
-'/static/textures/2k_stars_milky_way.jpg'
+'/textures/2k_stars_milky_way.jpg'
 )
 scene.background = backgroundTexture
 const sunMaterial = new THREE.MeshBasicMaterial({
